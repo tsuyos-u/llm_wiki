@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Obsidian — マシン固有の状態は除外（Vault 設定 app/appearance/core-plugins は共有可）
+.obsidian/workspace.json
+.obsidian/workspace*.json
+.obsidian/cache
