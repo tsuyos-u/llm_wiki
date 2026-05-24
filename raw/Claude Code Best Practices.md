@@ -1,14 +1,3 @@
----
-title: "Claude Code Best Practices"
-source: "https://uxplanet.org/claude-code-best-practices-57fbc3d5d09e"
-author:
-  - "[[Nick Babich]]"
-published: 2026-04-29
-created: 2026-05-16
-description: "Claude Code Best Practices 8 practical recommendations for making the most of Claude Code 1. Treat Claude Code like a junior-to-mid engineer One of the biggest mistakes when using Claude Code is …"
-tags:
-  - "clippings"
----
 ![](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*rfqGZVxY8DIgsLy0ShMX1A.png)
 
 ## 8 practical recommendations for making the most of Claude Code
